@@ -6,7 +6,7 @@ const app = express();
 const PORT = 3000;
 
 // Initialize Google AI
-const genAI = new GoogleGenerativeAI("AIzaSyDOozsxJZKF3e1z1pBCF9LZ3SweZN4fyao");
+const genAI = new GoogleGenerativeAI("X");
 
 app.use(cors());
 app.use(express.json({ limit: '10mb' }));
@@ -40,4 +40,5 @@ app.post('/analyze', async (req, res) => {
 
 app.listen(PORT, () => {
     console.log(`✅ VitaPlanta Backend running on http://localhost:${PORT}`);
+
 });
